@@ -51,15 +51,15 @@ In JavaScript, functions are blocks of reusable code. They allow you to bundle f
 
 ### 1. Basic syntax
 
-const functionName = (params) => {
+**const** functionName = (params) => {
   // code to be executed
 }
 
 const: const should be used whenever a function expression is assigned to a variable.
-The function name: The name you choose for the function.
+**The function name**: The name you choose for the function.
 Parameters: Optional comma separated parameters. This is the data passed into the function. If there are no parameters, the () is still required.
-The arrow syntax: Indicates that this will be a function.
-The body: The statements that make up the function itself. Surrounded by curly braces.
+**The arrow syntax**: Indicates that this will be a function.
+**The body**: The statements that make up the function itself. Surrounded by curly braces.
 
 Example:
 
@@ -71,7 +71,7 @@ Tip: Functions often perform actions, so naming with a verb can make it clear wh
 
 ### 2. Calling a function
 
-To execute the function, you call or invoke it by using its name followed by parentheses.
+To execute the function, you _call_ or _invoke_ it by using its name followed by parentheses.
 
 Example:
 
@@ -100,3 +100,15 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
 #### h4
 ##### h5
 ###### h6
+
+This text is **bold**. This text is also __bold__.
+This text is in *italics*. This text is also in _italics_.
+
+This text is ***bold and italicized***. This text is also ___bold and italicized___.
+
+
+
+
+
+
+
