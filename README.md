@@ -24,7 +24,7 @@ const greet = (name) => {
 }
 ```
 
-Tip: Functions often perform actions, so naming with a verb can make it clear what the function does. Examples include fetchData( ), calculateArea( ), or printReport( ). 
+> Tip: Functions often perform actions, so naming with a verb can make it clear what the function does. Examples include fetchData( ), calculateArea( ), or printReport( ). 
 
 ## 2. Calling a function
 
@@ -145,6 +145,14 @@ const printItem = (item) => {
 This is [a reference][example].
 
 [example]: http://www.example.com/
+
+> This is a blockquote.
+
+> First level of blockquote.
+>> Nested blockquote.
+>>> Another nested blockquote.
+
+
 
 
 
