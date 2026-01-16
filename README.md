@@ -51,7 +51,7 @@ console.log(total) // Expected value: 6
 ```
 
 For more information on functions and how they are used in JS, check out the MDN docs. 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/FunctionsWriting a Function in JavaScript
+[Click here to see an example](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/FunctionsWriting) of a Function in JavaScript
 
 In JavaScript, functions are blocks of reusable code. They allow you to bundle functionality, make it more readable, and avoid repetition. Here's a brief tutorial on writing an arrow function in JavaScript.
 
@@ -104,7 +104,7 @@ console.log(total) // Expected value: 6
 ```
 
 For more information on functions and how they are used in JS, check out the MDN docs. 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
+[MDN Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 
 # h1
 ## h2
@@ -139,6 +139,12 @@ const printItem = (item) => {
 const printItem = (item) => {
   console.log(item);
 }
+
+[Google](https://www.google.com)
+
+This is [a reference][example].
+
+[example]: http://www.example.com/
 
 
 
