@@ -106,6 +106,15 @@ console.log(total) // Expected value: 6
 For more information on functions and how they are used in JS, check out the MDN docs. 
 [MDN Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 
+***Image from Unplash***
+![Bag of words](https://images.unsplash.com/photo-1597392582469-a697322d5c16?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+
+***Local image from repo***
+![Wall of words](./img/downloaded-img.jpg)
+
+---
+---
+
 # h1
 ## h2
 ### h3
@@ -151,6 +160,13 @@ This is [a reference][example].
 > First level of blockquote.
 >> Nested blockquote.
 >>> Another nested blockquote.
+
+![some alt text](www.url_to_an_image.com/image)
+
+![Computer with Code](https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&q=80&w=1631&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+
+![Computer with Code](/modular-curriculum-all-courses/intro-to-markdown-lab/exercise/assets/james-harrison-unsplash.jpg)
+
 
 
 
